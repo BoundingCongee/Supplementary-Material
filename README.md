@@ -1,2 +1,6 @@
-# GTMCPP-Supplementary-Material
-Supplementary material for coverage path planning for cooling-constrained multi-coat spray painting.
+# Supplementary Material
+
+This repository provides supplementary material
+for the submitted manuscript.
+
+[View Supplementary Material](Supplementary-Material.pdf)
